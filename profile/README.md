@@ -32,6 +32,7 @@ Open-source SDKs, agent tools and automation integrations for getting YouTube tr
 | Zapier | [zapier-getyoutubetranscript](https://github.com/tubeagentkit/zapier-getyoutubetranscript) | app source |
 | Make | [make-getyoutubetranscript](https://github.com/tubeagentkit/make-getyoutubetranscript) | app source |
 | Apify | [apify-youtube-transcript-api](https://github.com/tubeagentkit/apify-youtube-transcript-api) | Actor source |
+| Browser (Tampermonkey, Violentmonkey) | [youtube-transcript-userscript](https://github.com/tubeagentkit/youtube-transcript-userscript) | install the `.user.js` |
 
 ## About
 
