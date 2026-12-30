@@ -26,6 +26,14 @@ Open-source SDKs, agent tools and automation integrations for getting YouTube tr
 | Haystack | [getyoutubetranscript-haystack](https://github.com/tubeagentkit/getyoutubetranscript-haystack) | `pip install getyoutubetranscript-haystack` |
 | CrewAI | [crewai-getyoutubetranscript](https://github.com/tubeagentkit/crewai-getyoutubetranscript) | `pip install crewai-getyoutubetranscript` |
 | `llm` CLI | [llm-getyoutubetranscript](https://github.com/tubeagentkit/llm-getyoutubetranscript) | `llm install llm-getyoutubetranscript` |
+| Terminal | [youtube-transcript-cli](https://github.com/tubeagentkit/youtube-transcript-cli) | `npm install -g @tubeagentkit/cli` |
+| Whole channels and playlists (one file per video) | [youtube-channel-transcript-downloader](https://github.com/tubeagentkit/youtube-channel-transcript-downloader) | `pip install youtube-channel-transcripts` |
+| Claude Code plugin | [getyoutubetranscript-claude-plugin](https://github.com/tubeagentkit/getyoutubetranscript-claude-plugin) | `/plugin install getyoutubetranscript --marketplace tubeagentkit/getyoutubetranscript-claude-plugin` |
+| Hermes Agent | [youtube-transcript-hermes-plugin](https://github.com/tubeagentkit/youtube-transcript-hermes-plugin) | `hermes plugins install tubeagentkit/youtube-transcript-hermes-plugin --no-enable` |
+| VS Code, Cursor and Windsurf (editor extension) | [getyoutubetranscript-vscode](https://github.com/tubeagentkit/getyoutubetranscript-vscode) | editor extension |
+| Obsidian | [youtube-transcript-obsidian](https://github.com/tubeagentkit/youtube-transcript-obsidian) | community plugin |
+| Joplin | [youtube-transcript-joplin](https://github.com/tubeagentkit/youtube-transcript-joplin) | `joplin-plugin-getyoutubetranscript` |
+| Node-RED | [node-red-contrib-getyoutubetranscript](https://github.com/tubeagentkit/node-red-contrib-getyoutubetranscript) | `npm install node-red-contrib-getyoutubetranscript` |
 | n8n | [n8n-nodes-getyoutubetranscript](https://github.com/tubeagentkit/n8n-nodes-getyoutubetranscript) | `n8n-nodes-getyoutubetranscript` (community node) |
 | Activepieces | [activepieces-piece-getyoutubetranscript](https://github.com/tubeagentkit/activepieces-piece-getyoutubetranscript) | `@tubeagentkit/piece-getyoutubetranscript` |
 | Dify | [dify-plugin-getyoutubetranscript](https://github.com/tubeagentkit/dify-plugin-getyoutubetranscript) | plugin package |
