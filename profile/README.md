@@ -34,6 +34,17 @@ Open-source SDKs, agent tools and automation integrations for getting YouTube tr
 | Apify | [apify-youtube-transcript-api](https://github.com/tubeagentkit/apify-youtube-transcript-api) | Actor source |
 | Browser (Tampermonkey, Violentmonkey) | [youtube-transcript-userscript](https://github.com/tubeagentkit/youtube-transcript-userscript) | install the `.user.js` |
 
+## Common questions
+
+**What is GetYouTubeTranscript?**
+GetYouTubeTranscript is a web tool, Chrome extension, REST API and MCP server that returns the transcript of a YouTube video as text, with timestamps if you want them.
+
+**Is the API a separate plan?**
+No. Every GetYouTubeTranscript plan includes the REST API and the MCP server, and the free credits work there too. Bigger plans add credits and higher rate limits. Current plans: [pricing page](https://getyoutubetranscript.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=org-profile).
+
+**Can it transcribe a YouTube video without captions?**
+Yes. When a video has no captions, GetYouTubeTranscript can make an AI transcript from the audio. In the API that is `mode=auto`. Live streams have to end first.
+
 ## About
 
 These repositories are maintained by the team behind GetYouTubeTranscript and are MIT licensed. Issues and pull requests are welcome on any of them.
