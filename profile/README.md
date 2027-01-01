@@ -15,6 +15,7 @@ Open-source SDKs, agent tools and automation integrations for getting YouTube tr
 |---|---|---|
 | Python | [youtube-transcript-api-python](https://github.com/tubeagentkit/youtube-transcript-api-python) | `pip install getyoutubetranscript` |
 | JavaScript / TypeScript | [youtube-transcript-api-node](https://github.com/tubeagentkit/youtube-transcript-api-node) | `npm install @tubeagentkit/getyoutubetranscript` |
+| Go | [getyoutubetranscript-go](https://github.com/pushkarsingh32/getyoutubetranscript-go) | `go get github.com/pushkarsingh32/getyoutubetranscript-go` |
 | Any language (REST, OpenAPI, curl examples) | [youtube-transcript-api](https://github.com/tubeagentkit/youtube-transcript-api) | none, HTTP |
 | MCP clients (remote server) | [youtube-mcp](https://github.com/tubeagentkit/youtube-mcp) | `https://getyoutubetranscript.com/api/mcp` |
 | Agent skill (Claude Code, Codex and others) | [youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) | `npx skills add tubeagentkit/youtube-transcript-skills --skill youtube-transcript` |
